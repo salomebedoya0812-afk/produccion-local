@@ -25,12 +25,20 @@ Cantidad de dias: 3
 
 ### Resultado obtenido por el estudiante
 
-Escribe aqui el resultado que mostro el programa:
+Dias registrados: 3
+Total de leche: 24.0 litros
+Promedio diario de leche: 8.0 litros
+Total de maiz: 65.0 kilos
+Promedio diario de maiz: 21.666666666666668 kilos
+
+Alertas:
+- La produccion promedio de leche es adecuada.
+- La produccion promedio de maiz es adecuada.
 
 
 ### La prueba fue correcta?
 
-- [ ] Si
+- [X] Si
 - [ ] No
 
 ---
@@ -57,10 +65,19 @@ Cantidad de dias: 2
 
 ### Resultado obtenido por el estudiante
 
+Dias registrados: 2
+Total de leche: 9.0 litros
+Promedio diario de leche: 4.5 litros
+Total de maiz: 25.0 kilos
+Promedio diario de maiz: 12.5 kilos
+
+Alertas:
+- Alerta: la produccion promedio de leche es baja.
+- Alerta: la produccion promedio de maiz es baja.
 
 ### La prueba fue correcta?
 
-- [ ] Si
+- [X] Si
 - [ ] No
 
 ---
@@ -83,10 +100,14 @@ El programa debe mostrar un mensaje de error y pedir el dato nuevamente.
 
 ### Resultado obtenido por el estudiante
 
+Dia 1
+Ingrese litros de leche producidos: -5
+Error: el valor no puede ser negativo. Intente de nuevo.
+Ingrese litros de leche producidos: 
 
 ### La prueba fue correcta?
 
-- [ ] Si
+- [X] Si
 - [ ] No
 
 ---
@@ -107,10 +128,14 @@ El programa debe mostrar un mensaje de error y pedir nuevamente el dato.
 
 ### Resultado obtenido por el estudiante
 
+Ingrese la cantidad de dias a registrar: abc
+Error: debe ingresar un numero valido. Intente de nuevo.
+
+Ingrese la cantidad de dias a registrar: 
 
 ### La prueba fue correcta?
 
-- [ ] Si
+- [X] Si
 - [ ] No
 
 ---
@@ -119,4 +144,4 @@ El programa debe mostrar un mensaje de error y pedir nuevamente el dato.
 
 Escribe que aprendiste al probar el programa:
 
-
+RESPUESTA: Al realizar los casos de prueba aprendí que probar un programa con diferentes escenarios permite confirmar que el código funciona correctamente y que cumple con lo que se espera. También comprobé que la validación de datos es muy importante, porque evita que el programa se caiga cuando el usuario ingresa valores negativos o texto en lugar de números. Además, entendí que las alertas son útiles para identificar rápidamente si la producción es baja, lo cual hace que el programa sea más práctico y aplicable en una finca o entorno rural.

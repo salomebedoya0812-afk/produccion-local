@@ -24,7 +24,7 @@ El estudiante debe demostrar que sabe:
 3. Selecciona **Extraer todo** o **Descomprimir**.
 4. Verifica que aparezca la carpeta `artefacto_semana_8_vscode`.
 
-Evidencia sugerida: captura de la carpeta descomprimida.
+NO FUE NECESARIO DESCOMPRIMIR EL ARCHIVO PARA ABRIR EL PROGRAMA
 
 ---
 
@@ -36,7 +36,7 @@ Evidencia sugerida: captura de la carpeta descomprimida.
 4. Busca la carpeta `artefacto_semana_8_vscode`.
 5. Haz clic en **Seleccionar carpeta**.
 
-Evidencia sugerida: captura de Visual Studio Code con la carpeta abierta.
+Nombre evidencia: Programa_abierto.png
 
 ---
 
@@ -54,6 +54,7 @@ Pregunta de reflexion:
 
 ¿Por que es importante organizar un proyecto en carpetas?
 
+RESPUESTA: Es importante porque permite mantener los archivos ordenados y fáciles de encontrar, evitando confusiones cuando el prroyecto crece. Ademeás, ayuda a separar el código fuente, la documentación y las evidencias, lo que mejora la claridad. También facilita la corrección de errores, el mantenimiento del programa y la entrega del proyecto de forma más profesional.
 ---
 
 ## Paso 4. Abrir el archivo principal
@@ -63,7 +64,7 @@ Pregunta de reflexion:
 3. Lee los comentarios iniciales del programa.
 4. Identifica las funciones principales.
 
-Evidencia sugerida: captura del archivo abierto.
+Nombre evidencia: Evidencia_paso4.png
 
 ---
 
